@@ -96,10 +96,10 @@ pub struct UpAngle {
 #[repr(C)]
 #[derive(Clone, Copy)]
 pub struct FFIVec3<T: Copy> {
-    pub x: T,
-    pub y: T,
-    pub z: T,
-}
+    pub x: T, // offset 0
+    pub y: T, // offset 4
+    pub z: T, // offset 8
+} // size 12
 
 impl<T: Copy> FFIVec3<T> {
     #[must_use]

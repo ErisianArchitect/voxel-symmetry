@@ -1,4 +1,6 @@
 
+mod simd;
+
 pub mod align;
 pub mod axis;
 pub mod face;
