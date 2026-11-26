@@ -830,7 +830,7 @@ impl Rot {
     #[must_use]
     #[inline(always)]
     pub const fn local_rotate_by_inverse(self, rotation: Self) -> Self {
-        rotation.rotate_by_inverse(rotation)
+        rotation.rotate_by_inverse(self)
     }
 
     /// Invert [Rotation]. This gives you a new rotation that can be used to "undo"
